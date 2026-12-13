@@ -1,0 +1,6 @@
+{
+  "name": "SafePothole AI: AI-Driven Predictive System for Water-Filled Pothole Risk Assessment and Safe Route Recommendation",
+  "description": "AI-driven predictive system for water-filled pothole risk assessment, Open-Meteo weather integration, OSRM road routing, and early hazard warnings.",
+  "requestFramePermissions": ["geolocation"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
